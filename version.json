@@ -1,0 +1,5 @@
+{
+  "android": null,
+  "testflight": { "version": "1.0.4", "build": 51 },
+  "appstore": { "version": "1.0.4" }
+}
